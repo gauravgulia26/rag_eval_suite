@@ -19,6 +19,7 @@ from rag_eval_suite.infra.embeddings import get_openai_embeddings
 from rag_eval_suite.infra.llm import get_groq_llm
 from rag_eval_suite.infra.observability import configure_langsmith, get_trace_config
 from rag_eval_suite.infra.vectorstores import MilvusStore
+from rag_eval_suite.utils.loaders import format_retrieved_context
 
 
 class RAGState(TypedDict, total=False):
@@ -49,20 +50,6 @@ def get_fast_response(question: str) -> str | None:
 
 def _read_prompt() -> str:
     return (PROJECT_ROOT / "prompt" / "rag_prompt.md").read_text(encoding="utf-8")
-
-
-def _format_context(documents: list[Document]) -> str:
-    if not documents:
-        return "No relevant context was retrieved."
-
-    sections = []
-    for index, document in enumerate(documents, start=1):
-        metadata = document.metadata or {}
-        source = metadata.get("source", "unknown source")
-        page = metadata.get("page")
-        location = f"{source}, page {page + 1}" if isinstance(page, int) else str(source)
-        sections.append(f"[Context {index} | {location}]\n{document.page_content}")
-    return "\n\n".join(sections)
 
 
 def _format_history(history: list[dict[str, str]]) -> str:
@@ -122,7 +109,7 @@ class RAGGraph:
                 f"{_format_history(history)}"
             )
         documents = self.retriever.invoke(retrieval_query, config=config)
-        return {"documents": documents, "context": _format_context(documents)}
+        return {"documents": documents, "context": format_retrieved_context(documents)}
 
     def generate(
         self,

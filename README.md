@@ -80,7 +80,20 @@ uv run download-data <owner/dataset>
 
 # Run ingestion with the configured defaults
 uv run ingest-data
+
+# Upload JSON evaluation examples directly from the shell
+source .venv/bin/activate
+upload-dataset data/golden \
+  --dataset-name rag-eval-golden \
+  --project rag-eval-suite
+
+# Or, without activating the virtual environment:
+python -m rag_eval_suite.cli.upload_dataset data/golden \
+  --dataset-name rag-eval-golden \
+  --project rag-eval-suite
 ```
+
+The upload command accepts either one `.json` file or a directory of JSON files. Each file may contain one example object, an array of example objects, or an object with an `examples` array. LangSmith-shaped examples must include an `inputs` object and may include `outputs`, `metadata`, `split`, `id`, and `created_at`. The repository's `query`/`ideal_answer` golden format is also supported automatically.
 
 ## Run with Docker
 

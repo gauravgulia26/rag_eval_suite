@@ -1,0 +1,502 @@
+[
+  {
+    "inputs": {
+      "question": "What is machine learning in simple terms?",
+      "context": "Machine learning gives computers the ability to learn from examples and improve at a task without being explicitly programmed with every rule."
+    },
+    "outputs": {
+      "answer": "Machine learning is the process of allowing a computer to learn patterns from examples so it can perform a task without every rule being programmed by hand."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "machine learning definition"}
+  },
+  {
+    "inputs": {
+      "question": "How does a learning problem use experience, task, and performance measure?",
+      "context": "Tom Mitchell defines learning using experience E, task T, and performance measure P. A program learns when its performance on task T, measured by P, improves with experience E."
+    },
+    "outputs": {
+      "answer": "A program learns from experience E for a task T when its performance on T, measured by P, improves as it gains more experience E."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "learning definition"}
+  },
+  {
+    "inputs": {
+      "question": "What are experience, task, and performance measure in the checkers example?",
+      "context": "In the checkers example, experience is playing many games, the task is playing checkers, and the performance measure is the fraction of games won against opponents."
+    },
+    "outputs": {
+      "answer": "Experience is playing many checkers games, the task is playing checkers, and performance is measured by how often the program wins."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "checkers example"}
+  },
+  {
+    "inputs": {
+      "question": "Why is handwritten digit recognition a machine learning problem?",
+      "context": "People write the same digit in many different ways, making it difficult to write a fixed rule for every possible handwriting style. A learning algorithm can infer the patterns from labeled examples."
+    },
+    "outputs": {
+      "answer": "Handwritten digit recognition is suited to machine learning because examples can teach the system the many visual variations of each digit, which would be difficult to encode as manual rules."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "applications"}
+  },
+  {
+    "inputs": {
+      "question": "What is supervised learning?",
+      "context": "Supervised learning provides an algorithm with training examples containing inputs and their correct outputs. The algorithm learns a relationship that can be used to predict outputs for new inputs."
+    },
+    "outputs": {
+      "answer": "Supervised learning learns from labeled input-output examples and uses the learned relationship to make predictions on new inputs."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "supervised learning"}
+  },
+  {
+    "inputs": {
+      "question": "What is the difference between regression and classification?",
+      "context": "Regression predicts a continuous numerical value, such as a house price. Classification predicts a discrete category, such as malignant versus benign."
+    },
+    "outputs": {
+      "answer": "Regression predicts continuous numbers, while classification predicts one of a set of discrete categories."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "supervised learning"}
+  },
+  {
+    "inputs": {
+      "question": "What does unsupervised learning do?",
+      "context": "In unsupervised learning, the algorithm receives data without correct labels and must discover useful structure or patterns in the data on its own."
+    },
+    "outputs": {
+      "answer": "Unsupervised learning finds patterns or structure in unlabeled data instead of learning from provided correct outputs."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "unsupervised learning"}
+  },
+  {
+    "inputs": {
+      "question": "Why is clustering an unsupervised learning method?",
+      "context": "Clustering groups similar data points without being told the correct group label for each point. The groups are discovered from similarities in the data."
+    },
+    "outputs": {
+      "answer": "Clustering is unsupervised because it discovers groups from the data without predefined labels for the groups."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "clustering"}
+  },
+  {
+    "inputs": {
+      "question": "How can clustering help analyze gene data?",
+      "context": "Genes can be grouped according to how similarly they respond across experiments. Such clusters can reveal genes with related behavior."
+    },
+    "outputs": {
+      "answer": "Clustering can group genes with similar responses across experiments, helping reveal sets of genes that behave in related ways."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "clustering"}
+  },
+  {
+    "inputs": {
+      "question": "What is the cocktail party problem?",
+      "context": "The cocktail party problem involves separating individual voices or sound sources when multiple speakers and background sounds are mixed together."
+    },
+    "outputs": {
+      "answer": "It is the problem of recovering separate speakers or sound sources from a mixture of voices and background noise."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "independent component analysis"}
+  },
+  {
+    "inputs": {
+      "question": "How can two microphones help separate speakers?",
+      "context": "Each microphone records a different mixture because it is located at a different position relative to the speakers. The differences between mixtures provide information for recovering the original sources."
+    },
+    "outputs": {
+      "answer": "Two microphones produce different mixtures of the speakers, and an unsupervised algorithm can use those differences to estimate the separate voices."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "independent component analysis"}
+  },
+  {
+    "inputs": {
+      "question": "What is reinforcement learning?",
+      "context": "Reinforcement learning concerns an agent making a sequence of decisions. It learns from reward and punishment signals that indicate whether actions lead to desirable outcomes."
+    },
+    "outputs": {
+      "answer": "Reinforcement learning trains an agent to choose actions over time using rewards and penalties as feedback."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "reinforcement learning"}
+  },
+  {
+    "inputs": {
+      "question": "What does a reward function do in reinforcement learning?",
+      "context": "A reward function specifies which outcomes or behaviors are good and which are bad. The agent seeks actions that maximize cumulative positive reward."
+    },
+    "outputs": {
+      "answer": "A reward function defines the feedback signal for outcomes, allowing the agent to favor actions that produce higher rewards and avoid actions that produce penalties."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "reinforcement learning"}
+  },
+  {
+    "inputs": {
+      "question": "Why is predicting a house price supervised learning?",
+      "context": "The training set contains house features such as size and the known selling price for each house. The algorithm learns from these labeled examples to predict a price for a new house."
+    },
+    "outputs": {
+      "answer": "It is supervised learning because each training house has input features paired with a known correct price."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "regression"}
+  },
+  {
+    "inputs": {
+      "question": "What is the purpose of a feature in a machine learning model?",
+      "context": "A feature is an input measurement supplied to the learning algorithm, such as house size or number of bedrooms. The selected features help determine how well the model can represent the target relationship."
+    },
+    "outputs": {
+      "answer": "A feature is an input variable used by the model to learn or predict the target outcome."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "features"}
+  },
+  {
+    "inputs": {
+      "question": "What was the supervised learning example involving the self-driving car?",
+      "context": "A human driver demonstrated steering directions for different road views. The car learned from those input-view and steering-direction pairs to produce steering actions that kept it on the road."
+    },
+    "outputs": {
+      "answer": "The car learned steering behavior from examples provided by a human driver, making it a supervised learning application."
+    },
+    "metadata": {"source": "MachineLearning-Lecture02.pdf", "topic": "supervised learning"}
+  },
+  {
+    "inputs": {
+      "question": "What is the hypothesis in linear regression?",
+      "context": "For linear regression, the hypothesis is represented as h_theta(x) = theta transpose x. The parameter vector theta determines the contribution of each feature, including the intercept feature."
+    },
+    "outputs": {
+      "answer": "The linear regression hypothesis is a linear combination of the input features, written as h_theta(x) = theta^T x."
+    },
+    "metadata": {"source": "MachineLearning-Lecture02.pdf", "topic": "linear regression"}
+  },
+  {
+    "inputs": {
+      "question": "What does the intercept feature do in linear regression?",
+      "context": "The input vector convention sets x_0 equal to 1. The parameter theta_0 then supplies the intercept term in the linear model."
+    },
+    "outputs": {
+      "answer": "The intercept feature x_0 = 1 allows theta_0 to provide the constant offset of the linear regression model."
+    },
+    "metadata": {"source": "MachineLearning-Lecture02.pdf", "topic": "linear regression"}
+  },
+  {
+    "inputs": {
+      "question": "What is the cost function used in linear regression?",
+      "context": "The lecture defines a quadratic cost that sums the squared difference between each prediction h_theta(x^(i)) and its target y^(i), with a factor of one half."
+    },
+    "outputs": {
+      "answer": "The linear regression cost function is the half-sum of squared prediction errors over the training examples."
+    },
+    "metadata": {"source": "MachineLearning-Lecture02.pdf", "topic": "cost function"}
+  },
+  {
+    "inputs": {
+      "question": "What is gradient descent trying to do?",
+      "context": "Gradient descent repeatedly changes the parameter values in the direction that decreases the cost function. The process continues until it reaches a local minimum or converges."
+    },
+    "outputs": {
+      "answer": "Gradient descent minimizes the model's cost by repeatedly moving the parameters in the direction of decreasing error."
+    },
+    "metadata": {"source": "MachineLearning-Lecture02.pdf", "topic": "gradient descent"}
+  },
+  {
+    "inputs": {
+      "question": "How does the learning rate affect gradient descent?",
+      "context": "The learning rate controls the size of each parameter update. A value that is too small makes learning slow, while a value that is too large can cause the algorithm to overshoot or fail to converge."
+    },
+    "outputs": {
+      "answer": "The learning rate determines the step size: small values converge slowly, while excessively large values can overshoot the minimum or diverge."
+    },
+    "metadata": {"source": "MachineLearning-Lecture02.pdf", "topic": "gradient descent"}
+  },
+  {
+    "inputs": {
+      "question": "What is the normal equation in linear regression?",
+      "context": "The normal equation gives a closed-form solution for the parameter vector: theta = (X transpose X) inverse X transpose y, when the required inverse exists."
+    },
+    "outputs": {
+      "answer": "The normal equation computes the minimizing parameters directly as theta = (X^T X)^(-1) X^T y."
+    },
+    "metadata": {"source": "MachineLearning-Lecture02.pdf", "topic": "normal equation"}
+  },
+  {
+    "inputs": {
+      "question": "When might the normal equation be preferable to gradient descent?",
+      "context": "The normal equation obtains the linear regression parameters in closed form without iterative updates. Gradient descent is useful when the number of features makes the matrix computation or inversion expensive."
+    },
+    "outputs": {
+      "answer": "The normal equation can be convenient for smaller feature sets because it solves for the parameters directly, whereas gradient descent scales better to very large problems."
+    },
+    "metadata": {"source": "MachineLearning-Lecture02.pdf", "topic": "normal equation"}
+  },
+  {
+    "inputs": {
+      "question": "Why can a human steering example be called supervised learning?",
+      "context": "For each road image, the human driver supplies a steering angle that acts as the correct label. The learning system attempts to reproduce those steering labels for new images."
+    },
+    "outputs": {
+      "answer": "It is supervised because the human driver labels each visual input with the desired steering direction."
+    },
+    "metadata": {"source": "MachineLearning-Lecture02.pdf", "topic": "supervised learning"}
+  },
+  {
+    "inputs": {
+      "question": "What is locally weighted regression?",
+      "context": "Locally weighted regression fits a model by giving more influence to training examples near the query point and less influence to examples farther away."
+    },
+    "outputs": {
+      "answer": "Locally weighted regression emphasizes nearby training examples when making a prediction, so the fitted model is adapted to the local region of the input space."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "locally weighted regression"}
+  },
+  {
+    "inputs": {
+      "question": "What is underfitting?",
+      "context": "Underfitting occurs when a model is too simple or uses too few useful features to capture clear patterns in the data. It performs poorly even on the training data."
+    },
+    "outputs": {
+      "answer": "Underfitting is the failure of an overly simple model to capture important patterns in the data."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "underfitting"}
+  },
+  {
+    "inputs": {
+      "question": "What is overfitting?",
+      "context": "Overfitting occurs when a model is so complex that it fits the training examples extremely closely, including accidental details, and does not generalize well to new examples."
+    },
+    "outputs": {
+      "answer": "Overfitting is when a model learns the training data too closely and therefore performs poorly on unseen data."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "overfitting"}
+  },
+  {
+    "inputs": {
+      "question": "How can adding polynomial features change a linear regression model?",
+      "context": "A linear regression model can include features such as x, x squared, and higher powers. Although it remains linear in its parameters, it can represent a curved polynomial relationship in the original feature."
+    },
+    "outputs": {
+      "answer": "Adding polynomial features lets linear regression model nonlinear curves while remaining linear with respect to the parameters."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "polynomial features"}
+  },
+  {
+    "inputs": {
+      "question": "Why might a high-degree polynomial fit be a poor predictor?",
+      "context": "A high-degree polynomial can pass almost exactly through the training points but produce an implausible curve between or beyond them. This is an example of a model that may overfit."
+    },
+    "outputs": {
+      "answer": "It may fit the training data perfectly while modeling noise and behaving poorly on new housing examples, which is overfitting."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "overfitting"}
+  },
+  {
+    "inputs": {
+      "question": "How does logistic regression differ from linear regression?",
+      "context": "Linear regression predicts a continuous value. Logistic regression is introduced as a classification algorithm and models the probability of a binary outcome using a sigmoid-shaped function."
+    },
+    "outputs": {
+      "answer": "Logistic regression is used for classification and estimates a probability for a binary class, whereas linear regression predicts a continuous numerical value."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "logistic regression"}
+  },
+  {
+    "inputs": {
+      "question": "What does the sigmoid function do in logistic regression?",
+      "context": "The sigmoid function maps a real-valued model score to a number between zero and one. That value can be interpreted as the estimated probability of the positive class."
+    },
+    "outputs": {
+      "answer": "The sigmoid function converts a model score into a value between zero and one, which can represent the probability of the positive class."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "logistic regression"}
+  },
+  {
+    "inputs": {
+      "question": "What is the perceptron algorithm used for?",
+      "context": "The perceptron is introduced as an early classification algorithm. It makes a binary decision based on a weighted combination of the input features."
+    },
+    "outputs": {
+      "answer": "The perceptron is a binary classification algorithm that uses a weighted feature combination to decide between classes."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "perceptron"}
+  },
+  {
+    "inputs": {
+      "question": "What is Newton's method used for in the lecture?",
+      "context": "Newton's method is presented as an alternative procedure for fitting logistic regression parameters. It uses derivative information to find a parameter value that optimizes the objective."
+    },
+    "outputs": {
+      "answer": "Newton's method is an optimization algorithm that can be used to fit the parameters of a logistic regression model."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "Newton's method"}
+  },
+  {
+    "inputs": {
+      "question": "What do m and n represent in the lecture's notation?",
+      "context": "The notation uses m for the number of training examples and n for the number of features. The examples are indexed separately from the feature dimensions."
+    },
+    "outputs": {
+      "answer": "m is the number of training examples, and n is the number of features in each example."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "notation"}
+  },
+  {
+    "inputs": {
+      "question": "Why is feature choice important?",
+      "context": "The choice of features can strongly affect how well a learning algorithm performs. For housing, size and number of bedrooms are possible features, while derived features such as size squared can represent different relationships."
+    },
+    "outputs": {
+      "answer": "Feature choice matters because useful features make the target relationship easier to model, while poor or insufficient features can cause underfitting or weak predictions."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "features"}
+  },
+  {
+    "inputs": {
+      "question": "What is the purpose of a training example in supervised learning?",
+      "context": "A training example pairs an input x with a target y. The collection of such pairs is used to estimate parameters that can reproduce the target relationship for new inputs."
+    },
+    "outputs": {
+      "answer": "A training example supplies an input together with its correct target so the model can learn how inputs relate to outputs."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "training data"}
+  },
+  {
+    "inputs": {
+      "question": "How does the normal equation differ from an iterative optimizer?",
+      "context": "The normal equation calculates the minimizing parameter vector through a closed-form matrix expression. Gradient descent instead starts with parameter values and repeatedly updates them."
+    },
+    "outputs": {
+      "answer": "The normal equation solves for the parameters directly, while an iterative optimizer such as gradient descent approaches the solution through repeated updates."
+    },
+    "metadata": {"source": "MachineLearning-Lecture02.pdf", "topic": "optimization"}
+  },
+  {
+    "inputs": {
+      "question": "What does it mean for a model to generalize?",
+      "context": "A model generalizes when the relationship learned from training examples remains useful on new examples that were not used during fitting. Overfitting harms this ability."
+    },
+    "outputs": {
+      "answer": "Generalization means performing well on unseen examples rather than only memorizing the training examples."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "generalization"}
+  },
+  {
+    "inputs": {
+      "question": "What is the role of a decision boundary in classification?",
+      "context": "A classifier can separate examples from different classes using a boundary in feature space. A new example is classified according to which side of the boundary it falls on."
+    },
+    "outputs": {
+      "answer": "A decision boundary separates classes in feature space and determines the predicted class for a new point."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "classification"}
+  },
+  {
+    "inputs": {
+      "question": "How does reinforcement learning differ from a one-shot prediction?",
+      "context": "A one-shot prediction produces one decision and then receives a consequence. Reinforcement learning usually involves a sequence of actions in which early choices can affect later states and rewards."
+    },
+    "outputs": {
+      "answer": "Reinforcement learning involves sequential decisions whose effects can carry forward, unlike a one-shot prediction that makes a single decision."
+    },
+    "metadata": {"source": "MachineLearning-Lecture01.pdf", "topic": "reinforcement learning"}
+  },
+  {
+    "inputs": {
+      "question": "Why can a quadratic housing model be better than a linear one?",
+      "context": "If housing price changes with size in a curved way, a feature such as size squared lets the model represent a quadratic relationship that a straight line cannot capture."
+    },
+    "outputs": {
+      "answer": "A quadratic model can be better when the data contains curvature because the squared feature can represent that nonlinear trend."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "polynomial regression"}
+  },
+  {
+    "inputs": {
+      "question": "What is maximum likelihood doing in logistic regression?",
+      "context": "The logistic regression parameters are selected to maximize the likelihood of the observed labeled training data, or equivalently its log likelihood. Gradient ascent can optimize this objective."
+    },
+    "outputs": {
+      "answer": "Maximum likelihood chooses logistic regression parameters that make the observed training labels as probable as possible under the model."
+    },
+    "metadata": {"source": "MachineLearning-Lecture04.pdf", "topic": "maximum likelihood"}
+  },
+  {
+    "inputs": {
+      "question": "What does gradient ascent do for logistic regression?",
+      "context": "For logistic regression, gradient ascent can update theta in the direction that increases the log likelihood until a maximizing parameter value is reached."
+    },
+    "outputs": {
+      "answer": "Gradient ascent repeatedly updates the parameters to increase the logistic regression log likelihood."
+    },
+    "metadata": {"source": "MachineLearning-Lecture04.pdf", "topic": "gradient ascent"}
+  },
+  {
+    "inputs": {
+      "question": "Why is a sigmoid output useful for a binary classifier?",
+      "context": "The sigmoid output is bounded between zero and one, so it can be interpreted as a probability for one of two classes. A threshold can then convert the probability into a class decision."
+    },
+    "outputs": {
+      "answer": "A sigmoid produces a probability-like value between zero and one, which can be thresholded to make a binary classification decision."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "binary classification"}
+  },
+  {
+    "inputs": {
+      "question": "What is the main danger of fitting a model that is too complex?",
+      "context": "A model with too many degrees of freedom can fit incidental details in the training set rather than the underlying pattern. Its training error may be low while its performance on new data is poor."
+    },
+    "outputs": {
+      "answer": "The main danger is overfitting: the model memorizes training-specific details and fails to generalize to new data."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "model complexity"}
+  },
+  {
+    "inputs": {
+      "question": "How do features and parameters differ?",
+      "context": "Features are measured properties of an input, such as house size. Parameters such as theta are learned values that determine how the model combines those features to make a prediction."
+    },
+    "outputs": {
+      "answer": "Features come from the input data, while parameters are learned by the algorithm to weight and combine those features."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "model notation"}
+  },
+  {
+    "inputs": {
+      "question": "What kind of task is logistic regression designed to solve?",
+      "context": "Logistic regression is introduced as a classification method, such as deciding whether an example belongs to one of two classes. It models the probability of a class from the feature vector."
+    },
+    "outputs": {
+      "answer": "Logistic regression is designed for classification tasks, especially binary decisions based on input features."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "logistic regression"}
+  },
+  {
+    "inputs": {
+      "question": "What does the cost function measure in a regression model?",
+      "context": "The quadratic cost compares model predictions with their target values and aggregates the squared errors across the training set. A lower cost means smaller overall squared prediction error."
+    },
+    "outputs": {
+      "answer": "The cost function measures the model's aggregate prediction error, using squared differences between predictions and targets in the regression case."
+    },
+    "metadata": {"source": "MachineLearning-Lecture02.pdf", "topic": "cost function"}
+  },
+  {
+    "inputs": {
+      "question": "Why can a model with zero training error still be bad?",
+      "context": "A sufficiently flexible model can pass through every training point while learning noise or accidental variation. Its predictions on unseen points may then be inaccurate."
+    },
+    "outputs": {
+      "answer": "Zero training error does not guarantee good generalization because the model may have overfit the training data instead of learning the underlying pattern."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "generalization"}
+  },
+  {
+    "inputs": {
+      "question": "What is the relationship between a model's hypothesis and its parameters?",
+      "context": "The hypothesis is the prediction function h_theta(x). The parameter vector theta controls the coefficients in that function and therefore changes the predictions produced for a given input."
+    },
+    "outputs": {
+      "answer": "The hypothesis is the prediction function, and its parameters determine the function's coefficients and predictions."
+    },
+    "metadata": {"source": "MachineLearning-Lecture03.pdf", "topic": "hypothesis"}
+  }
+]

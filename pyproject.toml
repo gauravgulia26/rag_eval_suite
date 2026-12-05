@@ -33,12 +33,14 @@ dependencies = [
     "typer>=0.29.2",
     "uvicorn[standard]>=0.34.0",
     "langchain-typesafe>=0.1.0",
+    "langsmith>=0.16.0",
 ]
 
 [project.scripts]
 rag-eval-suite = "rag_eval_suite:main"
 download-data = 'rag_eval_suite.cli:app'
 ingest-data = 'rag_eval_suite.cli.ingestion:app'
+upload-dataset = 'rag_eval_suite.cli.upload_dataset:app'
 
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
